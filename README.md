@@ -5,7 +5,7 @@
 ## التحميل
 
 حمّل أحدث نسخة (ملف APK) من صفحة الإصدارات:
-https://github.com/tahaleley2026/qalb/releases/latest
+https://github.com/qalb-adhkar/qalb/releases/latest
 
 بعد التنزيل افتح الملف وثبّته على هاتفك. قد يطلب أندرويد السماح بالتثبيت من مصادر غير معروفة.
 
