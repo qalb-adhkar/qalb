@@ -1,6 +1,6 @@
 {
- "versionCode": 113,
- "versionName": "7.0.5",
- "apkUrl": "https://github.com/qalb-adhkar/qalb/releases/download/v7.0.5/qalb.apk",
- "notes": "فحص التحديثات عند كل فتح وفي الخلفية مع إشعار تحميل، شاشة مشاركة التطبيق بالرابط والباكود، والودجت بقى يستغل المساحة الفاضية بالتاريخ الهجري وعدّاد الصلاة الجاية."
+ "versionCode": 114,
+ "versionName": "7.0.6",
+ "apkUrl": "https://github.com/qalb-adhkar/qalb/releases/download/v7.0.6/qalb.apk",
+ "notes": "تصحيح وقت العصر على طريقة الهيئة المصرية العامة للمساحة، وسطر مواقيت اليوم في الإعدادات، مع إبقاء خيار مذهب الحنفي."
 }
