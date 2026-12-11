@@ -1,6 +1,6 @@
 {
- "versionCode": 116,
- "versionName": "7.0.8",
- "apkUrl": "https://github.com/qalb-adhkar/qalb/releases/download/v7.0.8/qalb.apk",
- "notes": "تصحيح علامة ص/م في وقت الصلاة على الودجت."
+ "versionCode": 117,
+ "versionName": "7.0.9",
+ "apkUrl": "https://github.com/qalb-adhkar/qalb/releases/download/v7.0.9/qalb.apk",
+ "notes": "المواقيت تلقائي على موقعك، والودجت بيتحدّث فورًا مع أي تغيير، مع تصحيح ص/م."
 }
