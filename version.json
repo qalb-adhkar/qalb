@@ -1,6 +1,6 @@
 {
- "versionCode": 114,
- "versionName": "7.0.6",
- "apkUrl": "https://github.com/qalb-adhkar/qalb/releases/download/v7.0.6/qalb.apk",
- "notes": "تصحيح وقت العصر على طريقة الهيئة المصرية العامة للمساحة، وسطر مواقيت اليوم في الإعدادات، مع إبقاء خيار مذهب الحنفي."
+ "versionCode": 115,
+ "versionName": "7.0.7",
+ "apkUrl": "https://github.com/qalb-adhkar/qalb/releases/download/v7.0.7/qalb.apk",
+ "notes": "التحديث مبقاش ينزّل من غير ما تدوس بنفسك، واختيار مذهب العصر بقى محفوظ، مع سطر مواقيت اليوم في الإعدادات."
 }
