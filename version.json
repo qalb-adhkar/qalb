@@ -1,6 +1,6 @@
 {
- "versionCode": 115,
- "versionName": "7.0.7",
- "apkUrl": "https://github.com/qalb-adhkar/qalb/releases/download/v7.0.7/qalb.apk",
- "notes": "التحديث مبقاش ينزّل من غير ما تدوس بنفسك، واختيار مذهب العصر بقى محفوظ، مع سطر مواقيت اليوم في الإعدادات."
+ "versionCode": 116,
+ "versionName": "7.0.8",
+ "apkUrl": "https://github.com/qalb-adhkar/qalb/releases/download/v7.0.8/qalb.apk",
+ "notes": "تصحيح علامة ص/م في وقت الصلاة على الودجت."
 }
