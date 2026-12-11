@@ -1,1 +1,6 @@
-{"versionCode": 112, "versionName": "7.0.4", "apkUrl": "https://drive.usercontent.google.com/download?id=16dCzqhKcAmGzxNJp4sCIzQPcdR7Lfq4W&export=download&confirm=t", "notes": "تحسينات في ودجت الأذكار: عدّاد الصلاة الجاية، عدّاد الذكر، والذكر بيتغير كل ٥ دقايق."}
+{
+ "versionCode": 113,
+ "versionName": "7.0.5",
+ "apkUrl": "https://github.com/qalb-adhkar/qalb/releases/download/v7.0.5/qalb.apk",
+ "notes": "فحص التحديثات عند كل فتح وفي الخلفية مع إشعار تحميل، شاشة مشاركة التطبيق بالرابط والباكود، والودجت بقى يستغل المساحة الفاضية بالتاريخ الهجري وعدّاد الصلاة الجاية."
+}
