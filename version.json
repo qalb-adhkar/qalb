@@ -1,6 +1,6 @@
 {
- "versionCode": 120,
- "versionName": "7.0.12",
- "apkUrl": "https://github.com/qalb-adhkar/qalb/releases/download/v7.0.12/qalb.apk",
- "notes": "صوت الأذان بقى يثبت على اختيارك، و«متنوع» بيفضل محفوظ. ولو الصوت مش محمّل التطبيق بيقولك."
+ "versionCode": 122,
+ "versionName": "7.0.14",
+ "apkUrl": "https://drive.usercontent.google.com/download?id=1vtEpLcqD8DwzDD8ua2xaubOTi2xa1RAL&export=download&confirm=t",
+ "notes": "التطبيق بقى أخف: تفسير ابن كثير والسعدي بيتحمّلوا أول مرة تفتحهم بدل ما يبقوا جوه الملف، مع شريط تقدم وإعادة محاولة، وبعدها يفتحوا بلا إنترنت. وكل إصلاحات 7.0.13 زي ما هي."
 }
