@@ -1,6 +1,6 @@
 {
- "versionCode": 122,
- "versionName": "7.0.14",
- "apkUrl": "https://drive.usercontent.google.com/download?id=1vtEpLcqD8DwzDD8ua2xaubOTi2xa1RAL&export=download&confirm=t",
- "notes": "التطبيق بقى أخف: تفسير ابن كثير والسعدي بيتحمّلوا أول مرة تفتحهم بدل ما يبقوا جوه الملف، مع شريط تقدم وإعادة محاولة، وبعدها يفتحوا بلا إنترنت. وكل إصلاحات 7.0.13 زي ما هي."
+ "versionCode": 123,
+ "versionName": "7.0.15",
+ "apkUrl": "https://drive.usercontent.google.com/download?id=17FbeDJNcRPFoRpxPNpkplMwvoTDSfDfY&export=download&confirm=t",
+ "notes": "إصلاح أذان الفجر: الصوت اللي اخترته بقى بيتحمّل ويتثبّت على الجهاز قبل الجدولة، فمش هيرجع لأذان الحرم. ولو التحميل فشل بيعيد المحاولة وينزّل من الويب."
 }
