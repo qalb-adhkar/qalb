@@ -1,6 +1,6 @@
 {
- "versionCode": 125,
- "versionName": "7.0.17",
- "apkUrl": "https://drive.usercontent.google.com/download?id=18vzVP4mju-BmMt8cISRR8G-v_P28JjQy&export=download&confirm=t",
- "notes": "إصلاح صوت أذان الفجر: الملف الناقص بيتشال ويتنزّل من جديد، والملفات الكبيرة بتتنزّل من الويب بدل مهلة الـ90 ثانية، والفجر مش هيرجع لأذان الحرم، ورسالة واضحة لو الصوت لسه مش متحمّل."
+ "versionCode": 126,
+ "versionName": "7.0.18",
+ "apkUrl": "https://drive.usercontent.google.com/download?id=1Te5i8Du8amvzqi2n8RidzveQRZIL95Pp&export=download&confirm=t",
+ "notes": "منبّهات الأذان بقت محفوظة ٣٠ يوم وبتتجدّد لوحدها، وإذن الإشعارات المرفوض ما بقاش يوقف الجدولة، وجديد «اختبار الأذان» في فحص الجرس."
 }
