@@ -1,6 +1,6 @@
 {
- "versionCode": 127,
- "versionName": "7.0.19",
- "apkUrl": "https://drive.usercontent.google.com/download?id=1QJbAR8kzJJXzkiAZHK4xjwJ026osfI7n&export=download&confirm=t",
- "notes": "المدينة والمواقيت بتتحدّث لوحدها لما تسافر (٢٠ كم أو أكتر)، والتوقيت بيتظبط لو سافرت بلد تاني، والأذان بيتعاد جدولته تلقائيًا."
+ "versionCode": 128,
+ "versionName": "7.0.20",
+ "apkUrl": "https://drive.usercontent.google.com/download?id=11ate8qWcqfvPdTxOWwID1ASOhrl_Lnxt&export=download&confirm=t",
+ "notes": "إصلاح صوت أذان الفجر: ملف القارئ المختار بقى ٣ ميجا وبيتنزّل بثبات، وزر الاختبار بقى يختبر نفس صوت الصلاة، وسجل الأذان بيوريك آخر محاولة وسببها."
 }
