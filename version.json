@@ -1,6 +1,6 @@
 {
- "versionCode": 124,
- "versionName": "7.0.16",
- "apkUrl": "https://drive.usercontent.google.com/download?id=14Pzv2XG7FB9CMRewNA6HQud3HgCoJGSm&export=download&confirm=t",
- "notes": "إصلاح صوت أذان الفجر: الملف المكسور بيتشال ويتنزّل من جديد، وعلامة «بلا إنترنت» بقت صادقة، والفجر مش هيرجع لأذان الحرم."
+ "versionCode": 125,
+ "versionName": "7.0.17",
+ "apkUrl": "https://drive.usercontent.google.com/download?id=18vzVP4mju-BmMt8cISRR8G-v_P28JjQy&export=download&confirm=t",
+ "notes": "إصلاح صوت أذان الفجر: الملف الناقص بيتشال ويتنزّل من جديد، والملفات الكبيرة بتتنزّل من الويب بدل مهلة الـ90 ثانية، والفجر مش هيرجع لأذان الحرم، ورسالة واضحة لو الصوت لسه مش متحمّل."
 }
