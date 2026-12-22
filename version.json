@@ -1,6 +1,7 @@
 {
- "versionCode": 128,
- "versionName": "7.0.20",
- "apkUrl": "https://drive.usercontent.google.com/download?id=11ate8qWcqfvPdTxOWwID1ASOhrl_Lnxt&export=download&confirm=t",
- "notes": "إصلاح صوت أذان الفجر: ملف القارئ المختار بقى ٣ ميجا وبيتنزّل بثبات، وزر الاختبار بقى يختبر نفس صوت الصلاة، وسجل الأذان بيوريك آخر محاولة وسببها."
+ "versionCode": 325,
+ "versionName": "7.0.216",
+ "apkUrl": "https://github.com/qalb-adhkar/qalb/releases/latest/download/qalb.apk",
+ "apkSha256": "60e1ceaccaecc8964479a1dd099cc7965cd4e53b96a123bbad3928f4c93f67a9",
+ "notes": "العلامة على القوس رجعت شمسًا أو قمرًا حسب الوقت والطقس، والقوس بلونين: تيل لما هو قادم وخوخي لما مضى، والعلامة تفضل واقفة على العشاء طول الليل. وأيقونة الطقس بقت بترسم فعلاً بدل ما كانت تختفي، والحرارة العليا والدنيا اتشالت وبقيت حرارة واحدة. والأهم: التطبيق بقى يعرف نسخته الحقيقية، ففحص التحديث بقى شغال."
 }
