@@ -1,7 +1,7 @@
 {
  "versionCode": 331,
  "versionName": "7.0.222",
- "apkUrl": "https://github.com/qalb-adhkar/qalb/releases/latest/download/qalb.apk",
+ "apkUrl": "https://github.com/qalb-adhkar/qalb/releases/download/v7.0.222/qalb.apk",
  "apkSha256": "57ada6782b14905ac08416fc429696146b13719dceb6642eb0180cfa9bfb3b99",
  "notes": "الدورة بقت ١٥ ذكر قصير بدل ١١: رفعنا سقف الطول لـ٦٠ حرف، ولسه سطر واحد على أصغر حجم. الترتيب بيتغيّر كل دورة، ومفيش ذكر بيتكرر قبل ما الدورة تخلص، ومكانه محفوظ. وفيها الصلاة على النبي والاستغفار والتسبيح في أي وقت. التطبيق بقى يعرف نسخته: ٧٫٠٫٢٢٢ (بناء ٣٣١)."
 }
