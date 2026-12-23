@@ -1,7 +1,7 @@
 {
- "versionCode": 337,
- "versionName": "7.0.228",
- "apkUrl": "https://github.com/qalb-adhkar/qalb/releases/download/v7.0.228/qalb.apk",
- "apkSha256": "02c1a22406c5f47120f0027901f8e3b79735d2819fba261c817b3f0db5cc6917",
- "notes": "تذكير أذكار الصباح بقى بيقف عند الشروق بالظبط، مش بيكمّل لحد الظهر. المسا زي ما هو من العصر للمغرب، والنوم من ١٠ بالليل لـ١٢، و٣٠ دقيقة بعد أي أذان زي ما هي. التطبيق بقى يعرف نسخته: ٧٫٠٫٢٢٨ (بناء ٣٣٧)."
+ "versionCode": 338,
+ "versionName": "7.0.229",
+ "apkUrl": "https://github.com/qalb-adhkar/qalb/releases/download/v7.0.229/qalb.apk",
+ "apkSha256": "fe3cb33b8d4a0a947d04fb5d1a4aafc629e6ac2b25ccba9b939d53457141d7b4",
+ "notes": "الذكر الطويل بقى بيتقسم سطرين بحجم كبير وواضح، ومفيش تراكب مع أيقونة الشمس. درجة الحرارة واسم المنطقة كبروا واتظبطوا على شمال الكارت. التطبيق بقى يعرف نسخته: ٧٫٠٫٢٢٩ (بناء ٣٣٨)."
 }
