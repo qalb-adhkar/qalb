@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "temp": 29.5,
+ "feels_like": 26.2,
+ "condition_code": 1,
+ "condition_ar": "أتربة وعوالق",
+ "icon": "dust",
+ "humidity": 17,
+ "visibility": 22660.0,
+ "wind": 10.2,
+ "is_day": 1,
+ "updated_at": "2026-12-23T14:26:16+02:00",
+ "source": "open-meteo+wttr"
+}
