@@ -1,7 +1,7 @@
 {
- "versionCode": 338,
- "versionName": "7.0.229",
- "apkUrl": "https://github.com/qalb-adhkar/qalb/releases/download/v7.0.229/qalb.apk",
- "apkSha256": "fe3cb33b8d4a0a947d04fb5d1a4aafc629e6ac2b25ccba9b939d53457141d7b4",
- "notes": "الذكر الطويل بقى بيتقسم سطرين بحجم كبير وواضح، ومفيش تراكب مع أيقونة الشمس. درجة الحرارة واسم المنطقة كبروا واتظبطوا على شمال الكارت. التطبيق بقى يعرف نسخته: ٧٫٠٫٢٢٩ (بناء ٣٣٨)."
+ "versionCode": 386,
+ "versionName": "7.0.279",
+ "apkUrl": "https://github.com/qalb-adhkar/qalb/releases/download/v7.0.279/qalb.apk",
+ "apkSha256": "72456756a0b32c2b9bed62b680d8a6eddc80b8748d9e227b7fb64564c1b2c4d0",
+ "notes": "التحديث من جوه التطبيق، والإشعارات، وتحسينات الويدجت."
 }
