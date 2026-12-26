@@ -1,7 +1,6 @@
 {
- "versionCode": 386,
- "versionName": "7.0.279",
- "apkUrl": "https://github.com/qalb-adhkar/qalb/releases/download/v7.0.279/qalb.apk",
- "apkSha256": "72456756a0b32c2b9bed62b680d8a6eddc80b8748d9e227b7fb64564c1b2c4d0",
- "notes": "التحديث من جوه التطبيق، والإشعارات، وتحسينات الويدجت."
+ "versionCode": 387,
+ "versionName": "7.0.280",
+ "apkUrl": "https://github.com/qalb-adhkar/qalb/releases/download/v7.0.280/qalb.apk",
+ "apkSha256": "582818b5eb27322031ce85bcc1e4b73d69c2c84bf536b5fd84b1a9ee294bf6b7"
 }
